@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Sister!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="sparkleCanvas" aria-hidden="true"></canvas>
+
+  <main class="page-shell">
+    <section class="hero card-glass">
+      <div class="badge">Tomorrow is your day ✨</div>
+      <h1>Happy Birthday, <span id="sisterName">Sister</span>!</h1>
+      <p class="subtitle">
+        Wishing you a day filled with joy, confidence, laughter, love, and everything that makes you smile.
+      </p>
+      <div class="actions">
+        <button id="celebrateBtn" class="primary-btn">Celebrate Her</button>
+        <a class="secondary-btn" href="#message">Read My Wish</a>
+      </div>
+    </section>
+
+    <section class="countdown card-glass" aria-label="Birthday countdown">
+      <p class="section-label">Countdown to the celebration</p>
+      <div class="timer-grid">
+        <div><strong id="days">00</strong><span>Days</span></div>
+        <div><strong id="hours">00</strong><span>Hours</span></div>
+        <div><strong id="minutes">00</strong><span>Minutes</span></div>
+        <div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+    </section>
+
+    <section id="message" class="message-card card-glass">
+      <p class="section-label">A little note for you</p>
+      <h2>To the most amazing sister</h2>
+      <p>
+        You make life brighter just by being in it. Your strength, kindness, humor, and heart are truly special.
+        On your birthday, I hope you feel as loved, celebrated, and appreciated as you deserve.
+      </p>
+      <p>
+        May this new year bring you beautiful opportunities, peaceful moments, bold dreams, and countless reasons to smile.
+        Keep shining, keep growing, and keep being wonderfully you.
+      </p>
+      <div class="signature">With love, always 💛</div>
+    </section>
+
+    <section class="highlights">
+      <article class="mini-card">
+        <span>🌟</span>
+        <h3>Brilliant</h3>
+        <p>You carry a light that inspires everyone around you.</p>
+      </article>
+      <article class="mini-card">
+        <span>💐</span>
+        <h3>Beautiful Soul</h3>
+        <p>Your kindness makes ordinary days feel special.</p>
+      </article>
+      <article class="mini-card">
+        <span>🚀</span>
+        <h3>Unstoppable</h3>
+        <p>This year is yours to dream bigger and shine brighter.</p>
+      </article>
+    </section>
+
+    <section class="photo-strip card-glass">
+      <div class="photo-note">
+        <p class="section-label">Make it personal</p>
+        <h2>Add your favorite photos here</h2>
+        <p>Replace these boxes with pictures of you and your sister for an even more memorable website.</p>
+      </div>
+      <div class="photo-grid">
+        <div class="photo-placeholder"><img src="assets/one.jpeg" alt=""></div>
+        <div class="photo-placeholder"><img src="assets/two.jpeg" alt=""></div>
+        <div class="photo-placeholder"><img src="assets/three.jpeg" alt=""></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="confettiLayer" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
